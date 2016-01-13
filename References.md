@@ -1,0 +1,1 @@
+* [Is it Legal to Charge Tax on Shipping & Handling?](http://smallbusiness.chron.com/legal-charge-tax-shipping-handling-65706.html)
